@@ -3,6 +3,11 @@
 Laboratorio #3 de la asignatura **Electrónica Digital I** (2026-2).
 Diseño paso a paso en Verilog de un **PWM de 4 bits**.
 
+Integrantes:
+-Daniel Jiménez
+-Taizoo Ávila
+-Sebastian Poveda
+
 ## Video
 
 [![Ver video](https://img.youtube.com/vi/OgCjWzaqi6o/hqdefault.jpg)](https://youtu.be/OgCjWzaqi6o)
