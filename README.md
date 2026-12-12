@@ -5,7 +5,7 @@ Diseño paso a paso en Verilog de un **PWM de 4 bits**.
 
 ## Video
 
-[![Ver video](https://img.youtube.com/vi/wJ73tGrLLRk/hqdefault.jpg)](https://www.youtube.com/watch?v=wJ73tGrLLRk)
+[![Ver video](https://img.youtube.com/vi/OgCjWzaqi6o/hqdefault.jpg)](https://youtu.be/OgCjWzaqi6o)
 
 ## Contenido
 
