@@ -54,23 +54,4 @@ Módulo principal que une el contador y el comparador.
 
 ```
 
-### Paso 4 — Testbench
 
-Testbench que genera el reloj, aplica distintos valores de `duty` y guarda las formas de onda.
-
-```verilog
-// Código del testbench
-
-```
-
----
-
-## Resultados
-
-### Testbench
-
-<!-- ![Testbench del PWM](img/testbench-pwm.png) -->
-
-### GTKWave
-
-<!-- ![Formas de onda del PWM en GTKWave](img/gtkwave-pwm.png) -->
