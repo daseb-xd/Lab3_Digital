@@ -14,10 +14,6 @@ Diseño paso a paso en Verilog de un **PWM de 4 bits**.
   - [Paso 1 — Contador de 4 bits](#paso-1--contador-de-4-bits)
   - [Paso 2 — Comparador](#paso-2--comparador)
   - [Paso 3 — Módulo PWM](#paso-3--módulo-pwm)
-  - [Paso 4 — Testbench](#paso-4--testbench)
-- [Resultados](#resultados)
-  - [Testbench](#testbench)
-  - [GTKWave](#gtkwave)
 
 ## Funcionamiento
 
